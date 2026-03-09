@@ -1,0 +1,11 @@
+node_modules/
+ios/Pods/
+ios/build/
+android/build/
+android/.gradle/
+*.jsbundle
+.env
+.env.*
+ANSWER_KEY_INTERNAL.md
+.claude/
+CLAUDE.md
